@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Surangama 💖</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap");
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(
+          135deg,
+          #667eea 0%,
+          #764ba2 25%,
+          #f093fb 50%,
+          #ff6b9d 75%,
+          #feca57 100%
+        );
+        background-size: 400% 400%;
+        animation: gradientShift 20s ease infinite;
+        min-height: 100vh;
+        overflow-x: hidden;
+        color: #fff;
+        position: relative;
+      }
+      /* Enhanced Animated Background */
+
+      .background-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 0;
+        overflow: hidden;
+      }
+
+      .floating-shape {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(15px);
+        animation: floatShape 25s infinite ease-in-out;
+        box-shadow: 0 8px 32px rgba(255, 255, 255, 0.1);
+      }
+
+      .shape1 {
+        width: 400px;
+        height: 400px;
+        top: 5%;
+        left: 5%;
+        animation-delay: 0s;
+      }
+
+      .shape2 {
+        width: 250px;
+        height: 250px;
+        top: 50%;
+        right: 8%;
+        animation-delay: 7s;
+      }
+
+      .shape3 {
+        width: 180px;
+        height: 180px;
+        bottom: 15%;
+        left: 35%;
+        animation-delay: 14s;
+      }
+
+      .shape4 {
+        width: 320px;
+        height: 320px;
+        top: 70%;
+        right: 25%;
+        animation-delay: 3s;
+      }
+
+      .container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 20px;
+        position: relative;
+        z-index: 1;
+      }
+      /* Enhanced Hero Section */
+
+      .hero {
+        text-align: center;
+        padding: 120px 20px 80px;
+        position: relative;
+      }
+
+      .hero::before {
+        content: "🎉";
+        position: absolute;
+        top: 40px;
+        left: 20%;
+        font-size: 4em;
+        animation: rotate 4s linear infinite;
+      }
+
+      .hero::after {
+        content: "🎁";
+        position: absolute;
+        top: 40px;
+        right: 20%;
+        font-size: 4em;
+        animation: rotate 4s linear infinite reverse;
+      }
+
+      .hero-title {
+        font-family: "Playfair Display", serif;
+        font-size: 6em;
+        font-weight: 900;
+        background: linear-gradient(
+          135deg,
+          #fff 0%,
+          #ffd1dc 25%,
+          #ffb6c1 50%,
+          #fff 75%,
+          #ffd700 100%
+        );
+        background-size: 200% 200%;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        animation: gradientText 4s ease infinite, bounceIn 1.2s ease;
+        margin-bottom: 25px;
+        text-shadow: 0 0 40px rgba(255, 255, 255, 0.6);
+        letter-spacing: 2px;
+      }
+
+      .hero-subtitle {
+        font-family: "Dancing Script", cursive;
+        font-size: 2.5em;
+        font-weight: 700;
+        margin-top: 20px;
+        animation: fadeInUp 1.8s ease;
+        letter-spacing: 2px;
+        text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+      }
+
+      .date-badge {
+        display: inline-block;
+        background: rgba(255, 255, 255, 0.25);
+        backdrop-filter: blur(30px);
+        border: 3px solid rgba(255, 255, 255, 0.4);
+        padding: 18px 50px;
+        border-radius: 60px;
+        margin-top: 40px;
+        font-size: 1.5em;
+        font-weight: 600;
+        animation: pulse 2.5s infinite;
+        box-shadow: 0 8px 32px rgba(255, 255, 255, 0.2);
+      }
+      /* CAROUSEL SECTION - Main Feature */
+
+      .carousel-section {
+        padding: 80px 20px;
+        position: relative;
+      }
+
+      .section-title {
+        font-family: "Playfair Display", serif;
+        font-size: 4em;
+        text-align: center;
+        margin-bottom: 70px;
+        animation: fadeIn 1s ease;
+        text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        letter-spacing: 1px;
+      }
+
+      .carousel-container {
+        position: relative;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 40px 80px;
+      }
+
+      .carousel-wrapper {
+        overflow: hidden;
+        border-radius: 40px;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(40px);
+        border: 3px solid rgba(255, 255, 255, 0.3);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        position: relative;
+      }
+
+      .carousel-track {
+        display: flex;
+        transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .carousel-slide {
+        min-width: 100%;
+        padding: 80px 60px;
+        text-align: center;
+        position: relative;
+      }
+
+      .carousel-slide::before {
+        content: ""
+          ";
+ position: absolute;
+            top: 20px;
+            left: 30px;
+            font-size: 8em;
+            font-family: "
+          Playfair Display
+          ", serif;
+            opacity: 0.2;
+            color: #fff;
+        }
+        
+        .carousel-slide::after {
+            content: "
+          "";
+        position: absolute;
+        bottom: 20px;
+        right: 30px;
+        font-size: 8em;
+        font-family: "Playfair Display", serif;
+        opacity: 0.2;
+        color: #fff;
+      }
+
+      .quote-icon-large {
+        font-size: 5em;
+        margin-bottom: 30px;
+        display: block;
+        animation: floatIcon 3s ease-in-out infinite;
+      }
+
+      .quote-text-large {
+        font-size: 2em;
+        line-height: 1.8;
+        font-style: italic;
+        font-weight: 400;
+        position: relative;
+        z-index: 1;
+        text-shadow: 0 2px 15px rgba(0, 0, 0, 0.2);
+      }
+      /* Carousel Navigation */
+
+      .carousel-nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        padding: 0 20px;
+        pointer-events: none;
+      }
+
+      .carousel-btn {
+        pointer-events: all;
+        background: rgba(255, 255, 255, 0.3);
+        backdrop-filter: blur(20px);
+        border: 2px solid rgba(255, 255, 255, 0.5);
+        color: white;
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        font-size: 2em;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        z-index: 10;
+      }
+
+      .carousel-btn:hover {
+        background: rgba(255, 255, 255, 0.5);
+        transform: scale(1.15);
+        box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+      }
+
+      .carousel-btn:active {
+        transform: scale(0.95);
+      }
+      /* Carousel Indicators */
+
+      .carousel-indicators {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 40px;
+      }
+
+      .indicator {
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.4);
+        cursor: pointer;
+        transition: all 0.3s ease;
+        border: 2px solid transparent;
+      }
+
+      .indicator.active {
+        background: rgba(255, 255, 255, 0.9);
+        transform: scale(1.4);
+        box-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+      }
+
+      .indicator:hover {
+        background: rgba(255, 255, 255, 0.7);
+        transform: scale(1.2);
+      }
+      /* Enhanced Photo Gallery */
+
+      .gallery-section {
+        padding: 80px 20px;
+      }
+
+      .photo-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 50px;
+        padding: 20px;
+      }
+
+      .photo-frame {
+        position: relative;
+        border-radius: 35px;
+        overflow: hidden;
+        background: rgba(255, 255, 255, 0.18);
+        backdrop-filter: blur(30px);
+        border: 3px solid rgba(255, 255, 255, 0.35);
+        box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+        transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        transform-style: preserve-3d;
+      }
+
+      .photo-frame::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.4) 0%,
+          transparent 50%,
+          rgba(255, 255, 255, 0.2) 100%
+        );
+        opacity: 0;
+        transition: opacity 0.6s;
+        z-index: 1;
+      }
+
+      .photo-frame:hover::before {
+        opacity: 1;
+      }
+
+      .photo-frame:hover {
+        transform: translateY(-20px) scale(1.05) rotateX(5deg);
+        box-shadow: 0 25px 70px rgba(0, 0, 0, 0.4);
+      }
+
+      .photo-frame img {
+        width: 100%;
+        height: 380px;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.6s ease;
+      }
+
+      .photo-frame:hover img {
+        transform: scale(1.15);
+      }
+
+      .photo-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(
+          to top,
+          rgba(0, 0, 0, 0.95),
+          rgba(0, 0, 0, 0.5),
+          transparent
+        );
+        padding: 35px;
+        transform: translateY(100%);
+        transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 2;
+      }
+
+      .photo-frame:hover .photo-overlay {
+        transform: translateY(0);
+      }
+
+      .photo-overlay h3 {
+        font-size: 1.5em;
+        margin-bottom: 12px;
+        font-weight: 600;
+      }
+      /* Enhanced Love Letter */
+
+      .love-letter {
+        max-width: 950px;
+        margin: 100px auto;
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(40px);
+        border-radius: 50px;
+        padding: 80px 70px;
+        border: 3px solid rgba(255, 255, 255, 0.35);
+        box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+        position: relative;
+        transform: perspective(1000px);
+        transition: transform 0.3s ease;
+      }
+
+      .love-letter:hover {
+        transform: perspective(1000px) translateY(-10px);
+      }
+
+      .love-letter::before {
+        content: "💌";
+        position: absolute;
+        top: -40px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 4em;
+        animation: bounce 2.5s infinite;
+        filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.3));
+      }
+
+      .love-letter h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 3.5em;
+        text-align: center;
+        margin-bottom: 50px;
+        text-shadow: 0 3px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      .love-letter p {
+        font-size: 1.4em;
+        line-height: 2.2;
+        margin-bottom: 30px;
+        text-align: center;
+        text-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);
+      }
+      /* Enhanced Surprise Button */
+
+      .surprise-btn {
+        display: block;
+        margin: 70px auto;
+        padding: 25px 70px;
+        font-size: 1.6em;
+        background: linear-gradient(
+          135deg,
+          #f093fb 0%,
+          #f5576c 50%,
+          #ff6b9d 100%
+        );
+        border: none;
+        border-radius: 60px;
+        color: white;
+        cursor: pointer;
+        box-shadow: 0 15px 40px rgba(245, 87, 108, 0.6);
+        transition: all 0.4s ease;
+        position: relative;
+        overflow: hidden;
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+
+      .surprise-btn::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 0;
+        height: 0;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.4);
+        transform: translate(-50%, -50%);
+        transition: width 0.7s, height 0.7s;
+      }
+
+      .surprise-btn:hover::before {
+        width: 400px;
+        height: 400px;
+      }
+
+      .surprise-btn:hover {
+        transform: scale(1.15) translateY(-5px);
+        box-shadow: 0 20px 60px rgba(245, 87, 108, 0.8);
+      }
+
+      .surprise-btn span {
+        position: relative;
+        z-index: 1;
+      }
+      /* Enhanced Footer */
+
+      .footer {
+        text-align: center;
+        padding: 80px 20px;
+        font-size: 1.4em;
+      }
+
+      .footer p {
+        margin: 15px 0;
+        animation: fadeIn 2s ease;
+        text-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
+        font-weight: 500;
+      }
+      /* Animations */
+
+      @keyframes gradientShift {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      @keyframes gradientText {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      @keyframes floatShape {
+        0%,
+        100% {
+          transform: translate(0, 0) rotate(0deg) scale(1);
+        }
+        33% {
+          transform: translate(40px, -40px) rotate(120deg) scale(1.1);
+        }
+        66% {
+          transform: translate(-40px, 40px) rotate(240deg) scale(0.9);
+        }
+      }
+
+      @keyframes floatIcon {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-15px);
+        }
+      }
+
+      @keyframes bounceIn {
+        0% {
+          transform: scale(0);
+          opacity: 0;
+        }
+        50% {
+          transform: scale(1.15);
+        }
+        100% {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+          box-shadow: 0 8px 32px rgba(255, 255, 255, 0.2);
+        }
+        50% {
+          transform: scale(1.08);
+          box-shadow: 0 12px 40px rgba(255, 255, 255, 0.4);
+        }
+      }
+
+      @keyframes bounce {
+        0%,
+        100% {
+          transform: translateX(-50%) translateY(0);
+        }
+        50% {
+          transform: translateX(-50%) translateY(-15px);
+        }
+      }
+
+      @keyframes rotate {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @keyframes confettiFall {
+        0% {
+          top: -10%;
+          opacity: 1;
+          transform: rotate(0deg);
+        }
+        100% {
+          top: 110%;
+          opacity: 0;
+          transform: rotate(720deg);
+        }
+      }
+
+      @keyframes heartRise {
+        0% {
+          bottom: -10%;
+          opacity: 1;
+          transform: scale(1) rotate(0deg);
+        }
+        100% {
+          bottom: 110%;
+          opacity: 0;
+          transform: scale(1.5) rotate(180deg);
+        }
+      }
+
+      @keyframes sparkleOut {
+        0% {
+          opacity: 1;
+          transform: scale(1) rotate(0deg);
+        }
+        100% {
+          opacity: 0;
+          transform: scale(0) rotate(180deg);
+        }
+      }
+      /* Confetti & Hearts */
+
+      .confetti {
+        position: fixed;
+        width: 12px;
+        height: 12px;
+        background: #f0f;
+        opacity: 0;
+        animation: confettiFall 3s linear infinite;
+        pointer-events: none;
+        z-index: 9999;
+      }
+
+      .heart-float {
+        position: fixed;
+        font-size: 28px;
+        opacity: 0;
+        animation: heartRise 4.5s ease-out infinite;
+        pointer-events: none;
+        z-index: 9999;
+      }
+      /* Responsive Design */
+
+      @media (max-width: 768px) {
+        .hero-title {
+          font-size: 3.5em;
+        }
+        .hero-subtitle {
+          font-size: 1.8em;
+        }
+        .section-title {
+          font-size: 2.8em;
+        }
+        .carousel-container {
+          padding: 20px 40px;
+        }
+        .carousel-slide {
+          padding: 60px 40px;
+        }
+        .quote-text-large {
+          font-size: 1.5em;
+        }
+        .carousel-btn {
+          width: 55px;
+          height: 55px;
+          font-size: 1.5em;
+        }
+        .love-letter {
+          padding: 50px 35px;
+        }
+        .love-letter h2 {
+          font-size: 2.5em;
+        }
+        .love-letter p {
+          font-size: 1.2em;
+        }
+        .photo-grid {
+          grid-template-columns: 1fr;
+          gap: 35px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Animated Background -->
+    <div class="background-overlay">
+      <div class="floating-shape shape1"></div>
+      <div class="floating-shape shape2"></div>
+      <div class="floating-shape shape3"></div>
+      <div class="floating-shape shape4"></div>
+    </div>
+
+    <div class="container">
+      <!-- Hero Section -->
+      <div class="hero">
+        <h1 class="hero-title">Happy Birthday<br />Surangama</h1>
+        <p class="hero-subtitle">✨ Today We Celebrate You ✨</p>
+        <div class="date-badge">🎂 December 17, 2025 🎂</div>
+      </div>
+
+      <!-- CAROUSEL SECTION - Beautiful Quotes -->
+      <div class="carousel-section">
+        <h2 class="section-title">Words From My Heart</h2>
+        <div class="carousel-container">
+          <div class="carousel-wrapper">
+            <div class="carousel-track" id="carouselTrack">
+              <!-- Slide 1 -->
+              <div class="carousel-slide">
+                <span class="quote-icon-large">💖</span>
+                <p class="quote-text-large">
+                  "You're my sunshine on the darkest days. Every moment with you
+                  is a blessing I cherish beyond words."
+                </p>
+              </div>
+              <!-- Slide 2 -->
+              <div class="carousel-slide">
+                <span class="quote-icon-large">🌟</span>
+                <p class="quote-text-large">
+                  "To the world, you may just be one person. But to me, you are
+                  the entire universe and more."
+                </p>
+              </div>
+              <!-- Slide 3 -->
+              <div class="carousel-slide">
+                <span class="quote-icon-large">💫</span>
+                <p class="quote-text-large">
+                  "I fell in love with you once, and I keep falling every single
+                  day. You make my heart complete."
+                </p>
+              </div>
+              <!-- Slide 4 -->
+              <div class="carousel-slide">
+                <span class="quote-icon-large">🌹</span>
+                <p class="quote-text-large">
+                  "You're not just my love; you're my forever, my always, my
+                  everything."
+                </p>
+              </div>
+              <!-- Slide 5 -->
+              <div class="carousel-slide">
+                <span class="quote-icon-large">💕</span>
+                <p class="quote-text-large">
+                  "Every day with you is a blessing. You're my heart, my soul,
+                  my reason to smile."
+                </p>
+              </div>
+              <!-- Slide 6 -->
+              <div class="carousel-slide">
+                <span class="quote-icon-large">🦋</span>
+                <p class="quote-text-large">
+                  "When we're together or apart, you're first in my thoughts and
+                  first in my heart."
+                </p>
+              </div>
+              <!-- Slide 7 -->
+              <div class="carousel-slide">
+                <span class="quote-icon-large">🎨</span>
+                <p class="quote-text-large">
+                  "You make every moment special. I'm so lucky to call you mine,
+                  today and always."
+                </p>
+              </div>
+              <!-- Slide 8 -->
+              <div class="carousel-slide">
+                <span class="quote-icon-large">🌸</span>
+                <p class="quote-text-large">
+                  "Being with you feels like a love story I never want to end.
+                  You're my happily ever after."
+                </p>
+              </div>
+              <!-- Slide 9 -->
+              <div class="carousel-slide">
+                <span class="quote-icon-large">⭐</span>
+                <p class="quote-text-large">
+                  "I would climb the highest mountain just to see you smile. You
+                  complete me in every way."
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Navigation Buttons -->
+          <div class="carousel-nav">
+            <button class="carousel-btn" id="prevBtn">‹</button>
+            <button class="carousel-btn" id="nextBtn">›</button>
+          </div>
+
+          <!-- Indicators -->
+          <div class="carousel-indicators" id="indicators"></div>
+        </div>
+      </div>
+
+      <!-- Photo Gallery -->
+      <div class="gallery-section">
+        <h2 class="section-title">Our Beautiful Memories</h2>
+        <div class="photo-grid">
+          <div class="photo-frame">
+            <img src="1.jpeg" alt="Memory 1" />
+            <div class="photo-overlay">
+              <h3>💕 Forever in My Heart</h3>
+            </div>
+          </div>
+          <div class="photo-frame">
+            <img src="2.jpeg" alt="Memory 2" />
+            <div class="photo-overlay">
+              <h3>✨ Your Smile Lights My World</h3>
+            </div>
+          </div>
+          <div class="photo-frame">
+            <img src="3.jpeg" alt="Memory 3" />
+            <div class="photo-overlay">
+              <h3>🌈 Creating Magic Together</h3>
+            </div>
+          </div>
+          <div class="photo-frame">
+            <img src="4.jpeg" alt="Memory 4" />
+            <div class="photo-overlay">
+              <h3>💝 My Favorite Person</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Love Letter -->
+      <div class="love-letter">
+        <h2>A Letter to You</h2>
+        <p>
+          Today is all about celebrating the incredible person you are. From the
+          moment you entered my life, everything changed for the better.
+        </p>
+        <p>
+          You bring so much joy, laughter, and love into my world. Your presence
+          makes everything brighter, and your love makes me the happiest person
+          alive.
+        </p>
+        <p>
+          Happy Birthday my angel. You have a purer heart than crystal clear
+          water and a beauty that even the best of sunrises cannot overcome.
+        </p>
+        <p>
+          May this year bring you endless happiness, amazing adventures, and all
+          the dreams you've been wishing for. I promise to stand by your side
+          through every moment.
+        </p>
+        <p>
+          Here's to making more beautiful memories together! I love you more
+          than words can express. 💖
+        </p>
+      </div>
+
+      <!-- Surprise Button -->
+      <button class="surprise-btn" onclick="triggerSurprise()">
+        <span>💝 Click for a Special Surprise! 💝</span>
+      </button>
+
+      <!-- Footer -->
+      <div class="footer">
+        <p>✨ Made with Endless Love ✨</p>
+        <p>🎂 Happy Birthday Surangama! 🎂</p>
+        <p>💖 You deserve all the happiness in the world 💖</p>
+      </div>
+    </div>
+
+    <script>
+      // CAROUSEL FUNCTIONALITY
+      const track = document.getElementById("carouselTrack");
+      const prevBtn = document.getElementById("prevBtn");
+      const nextBtn = document.getElementById("nextBtn");
+      const indicatorsContainer = document.getElementById("indicators");
+
+      const slides = document.querySelectorAll(".carousel-slide");
+      const totalSlides = slides.length;
+      let currentIndex = 0;
+      let autoPlayInterval;
+
+      // Create indicators
+      slides.forEach((_, index) => {
+        const indicator = document.createElement("div");
+        indicator.classList.add("indicator");
+        if (index === 0) indicator.classList.add("active");
+        indicator.addEventListener("click", () => goToSlide(index));
+        indicatorsContainer.appendChild(indicator);
+      });
+
+      const indicators = document.querySelectorAll(".indicator");
+
+      function updateCarousel() {
+        const offset = -currentIndex * 100;
+        track.style.transform = `translateX(${offset}%)`;
+
+        // Update indicators
+        indicators.forEach((indicator, index) => {
+          indicator.classList.toggle("active", index === currentIndex);
+        });
+      }
+
+      function nextSlide() {
+        currentIndex = (currentIndex + 1) % totalSlides;
+        updateCarousel();
+      }
+
+      function prevSlide() {
+        currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+        updateCarousel();
+      }
+
+      function goToSlide(index) {
+        currentIndex = index;
+        updateCarousel();
+        resetAutoPlay();
+      }
+
+      function startAutoPlay() {
+        autoPlayInterval = setInterval(nextSlide, 5000);
+      }
+
+      function resetAutoPlay() {
+        clearInterval(autoPlayInterval);
+        startAutoPlay();
+      }
+
+      // Event listeners
+      nextBtn.addEventListener("click", () => {
+        nextSlide();
+        resetAutoPlay();
+      });
+
+      prevBtn.addEventListener("click", () => {
+        prevSlide();
+        resetAutoPlay();
+      });
+
+      // Keyboard navigation
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") {
+          prevSlide();
+          resetAutoPlay();
+        } else if (e.key === "ArrowRight") {
+          nextSlide();
+          resetAutoPlay();
+        }
+      });
+
+      // Touch swipe support
+      let touchStartX = 0;
+      let touchEndX = 0;
+
+      track.addEventListener("touchstart", (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      });
+
+      track.addEventListener("touchend", (e) => {
+        touchEndX = e.changedTouches[0].screenX;
+        handleSwipe();
+      });
+
+      function handleSwipe() {
+        if (touchStartX - touchEndX > 50) {
+          nextSlide();
+          resetAutoPlay();
+        } else if (touchEndX - touchStartX > 50) {
+          prevSlide();
+          resetAutoPlay();
+        }
+      }
+
+      // Start autoplay
+      startAutoPlay();
+
+      // Confetti Animation
+      function createConfetti() {
+        const colors = [
+          "#ff6b9d",
+          "#c44569",
+          "#764ba2",
+          "#667eea",
+          "#4facfe",
+          "#ffd700",
+          "#ff69b4",
+          "#feca57",
+        ];
+        for (let i = 0; i < 60; i++) {
+          setTimeout(() => {
+            const confetti = document.createElement("div");
+            confetti.className = "confetti";
+            confetti.style.left = Math.random() * 100 + "vw";
+            confetti.style.background =
+              colors[Math.floor(Math.random() * colors.length)];
+            confetti.style.animationDelay = Math.random() * 2 + "s";
+            confetti.style.animationDuration = Math.random() * 2 + 2 + "s";
+            document.body.appendChild(confetti);
+            setTimeout(() => confetti.remove(), 3000);
+          }, i * 40);
+        }
+      }
+
+      // Floating Hearts
+      function createHeart() {
+        const heart = document.createElement("div");
+        heart.className = "heart-float";
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = Math.random() * 2 + 3 + "s";
+        heart.style.animationDelay = Math.random() + "s";
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 4500);
+      }
+
+      // Continuous heart generation
+      setInterval(createHeart, 600);
+
+      // Surprise Button
+      function triggerSurprise() {
+        const messages = [
+          "You make every day brighter! ☀️",
+          "You're my favorite person in the world! 🌟",
+          "Thank you for being YOU! 💫",
+          "Here's to another amazing year together! 🎊",
+          "You deserve all the happiness in the world! 🌈",
+          "I love you more than words can express! 💖",
+          "You're my everything and so much more! ✨",
+          "Every moment with you is pure magic! 🎪",
+          "You're the best thing that ever happened to me! 💝",
+          "My love for you grows stronger each day! 🌹",
+        ];
+
+        const message = messages[Math.floor(Math.random() * messages.length)];
+        alert(message);
+
+        // Trigger confetti explosion
+        createConfetti();
+
+        // Extra hearts burst
+        for (let i = 0; i < 40; i++) {
+          setTimeout(createHeart, i * 40);
+        }
+      }
+
+      // Sparkle cursor effect
+      document.addEventListener("mousemove", (e) => {
+        if (Math.random() > 0.88) {
+          const sparkle = document.createElement("div");
+          sparkle.innerHTML = "✨";
+          sparkle.style.position = "fixed";
+          sparkle.style.left = e.clientX + "px";
+          sparkle.style.top = e.clientY + "px";
+          sparkle.style.pointerEvents = "none";
+          sparkle.style.fontSize = "22px";
+          sparkle.style.zIndex = "9999";
+          sparkle.style.animation = "sparkleOut 1s ease forwards";
+          document.body.appendChild(sparkle);
+          setTimeout(() => sparkle.remove(), 1000);
+        }
+      });
+
+      // Auto confetti on load
+      window.addEventListener("load", () => {
+        setTimeout(createConfetti, 1000);
+      });
+    </script>
+  </body>
+</html>
